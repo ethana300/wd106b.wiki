@@ -1,9 +1,3 @@
-* HTML
-
-## H1
-
-## H2
-
-## H3
-
-* CSS
+* [HTML](html)
+*[CSS](css)
+*[JavaScript](javascript)
